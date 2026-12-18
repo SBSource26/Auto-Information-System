@@ -1,0 +1,47 @@
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe.config
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.pdb
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.csprojResolveAssemblyReference.cache
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.Properties.Resources.resources
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.csproj.GenerateResource.Cache
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.exe
+c:\users\sean benedict manalo\documents\visual studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.pdb
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.LoginPage.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.MainMenuAdmin.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.MainMenuUser.resources
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe.config
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.exe
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.pdb
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.pdb
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.csprojResolveAssemblyReference.cache
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.LoginPage.resources
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.MainMenuAdmin.resources
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.MainMenuUser.resources
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.Properties.Resources.resources
+C:\Users\202350034\Downloads\AutoInformationSystem-20250304T050317Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.csproj.GenerateResource.Cache
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarsListAdmin.resources
+C:\Users\202350034\Downloads\AutoInformationSystem-20250307T045820Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe.config
+C:\Users\202350034\Downloads\AutoInformationSystem-20250307T045820Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.exe
+C:\Users\202350034\Downloads\AutoInformationSystem-20250307T045820Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.pdb
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe.config
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.exe
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.pdb
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.exe
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\bin\Debug\AutoInformationSystem.pdb
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.csprojResolveAssemblyReference.cache
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarsListAdmin.resources
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.LoginPage.resources
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.MainMenuAdmin.resources
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.MainMenuUser.resources
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.Properties.Resources.resources
+C:\Users\Sean Benedict Manalo\Downloads\AutoInformationSystem-20250308T080803Z-001\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.csproj.GenerateResource.Cache
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.Admins.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarCategoryAdmin.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarReviewsAdmin.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarCategoryUser.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarReviewsUser.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarsListUser.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarSpecificationsAdmin.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.CarSpecificationsUser.resources
+C:\Users\Sean Benedict Manalo\Documents\Visual Studio 2013\Projects\AutoInformationSystem\AutoInformationSystem\obj\Debug\AutoInformationSystem.Users.resources
