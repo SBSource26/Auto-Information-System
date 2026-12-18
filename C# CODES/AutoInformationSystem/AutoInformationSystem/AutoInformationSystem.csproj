@@ -1,0 +1,276 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3C810EB4-7341-445A-A5D8-A48D2754FD5E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AutoInformationSystem</RootNamespace>
+    <AssemblyName>AutoInformationSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admins.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admins.Designer.cs">
+      <DependentUpon>Admins.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarCategoryAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarCategoryAdmin.Designer.cs">
+      <DependentUpon>CarCategoryAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarCategoryUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarCategoryUser.Designer.cs">
+      <DependentUpon>CarCategoryUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarReviewsAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarReviewsAdmin.Designer.cs">
+      <DependentUpon>CarReviewsAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarReviewsUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarReviewsUser.Designer.cs">
+      <DependentUpon>CarReviewsUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsListAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsListAdmin.Designer.cs">
+      <DependentUpon>CarsListAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsListUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsListUser.Designer.cs">
+      <DependentUpon>CarsListUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarSpecificationsAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarSpecificationsAdmin.Designer.cs">
+      <DependentUpon>CarSpecificationsAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarSpecificationsUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarSpecificationsUser.Designer.cs">
+      <DependentUpon>CarSpecificationsUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Car_InformationDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Car_InformationDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Car_InformationDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Car_InformationDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Car_InformationDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Car_InformationDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Car_InformationDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Car_InformationDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Car_InformationDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Car_InformationDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="LoginPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginPage.Designer.cs">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenuAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenuAdmin.Designer.cs">
+      <DependentUpon>MainMenuAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenuUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenuUser.Designer.cs">
+      <DependentUpon>MainMenuUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users.Designer.cs">
+      <DependentUpon>Users.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admins.resx">
+      <DependentUpon>Admins.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarCategoryAdmin.resx">
+      <DependentUpon>CarCategoryAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarCategoryUser.resx">
+      <DependentUpon>CarCategoryUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarReviewsAdmin.resx">
+      <DependentUpon>CarReviewsAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarReviewsUser.resx">
+      <DependentUpon>CarReviewsUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsListAdmin.resx">
+      <DependentUpon>CarsListAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsListUser.resx">
+      <DependentUpon>CarsListUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarSpecificationsAdmin.resx">
+      <DependentUpon>CarSpecificationsAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarSpecificationsUser.resx">
+      <DependentUpon>CarSpecificationsUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginPage.resx">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenuAdmin.resx">
+      <DependentUpon>MainMenuAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenuUser.resx">
+      <DependentUpon>MainMenuUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Users.resx">
+      <DependentUpon>Users.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Car_InformationDataSet.xsc">
+      <DependentUpon>Car_InformationDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Car_InformationDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Car_InformationDataSet.xss">
+      <DependentUpon>Car_InformationDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet1.xsc">
+      <DependentUpon>Car_InformationDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Car_InformationDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Car_InformationDataSet1.xss">
+      <DependentUpon>Car_InformationDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet2.xsc">
+      <DependentUpon>Car_InformationDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Car_InformationDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Car_InformationDataSet2.xss">
+      <DependentUpon>Car_InformationDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet3.xsc">
+      <DependentUpon>Car_InformationDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Car_InformationDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Car_InformationDataSet3.xss">
+      <DependentUpon>Car_InformationDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet4.xsc">
+      <DependentUpon>Car_InformationDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Car_InformationDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Car_InformationDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Car_InformationDataSet4.xss">
+      <DependentUpon>Car_InformationDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
